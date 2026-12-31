@@ -599,3 +599,9 @@ html{overflow-x:clip}
 .v-pf .eqn{margin:20px 0 26px}.fq-f .eqn{margin-top:14px;font-size:1.3rem}.srf canvas{height:500px}@media (max-width:700px){.srf canvas{height:350px}.ptb.t1 table{min-width:0;font-size:13.5px}.ptb.t1 small{font-size:12px;margin-left:3px!important}.ptb.t1 td,.ptb.t1 th{padding-right:6px}.fq-f .eqn{font-size:1.12rem}}
 .eqn mfrac,.eqb mfrac{padding:0 .14em}
 .v-lab .v-n4 span,.v-lab .v-n4 small{color:var(--sky2)!important}
+
+/* portada breve */
+.v-spw.st{padding-bottom:56px}.v-spw.st .v-spn span{color:var(--sky2);font-size:1rem}.v-spx .v-spw{margin-top:0}.v-bd+.v-bd{margin-top:0}
+.v-h1{padding-bottom:0}
+.v-spw.st .v-spn span{text-align:center;padding:34px 6px 0;position:relative;font:600 1.02rem/1.25 'Montserrat',sans-serif;letter-spacing:-.02em}.v-spw.st .v-spn span::before{content:'';position:absolute;top:3px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--n7);border:2px solid var(--sky);box-sizing:border-box}.v-spw.st .v-spn span:nth-child(n+4)::before{border-radius:3px;border-color:var(--mint)}
+@media (max-width:760px){.v-spw.st .v-spn{display:grid;grid-template-columns:repeat(4,1fr);margin:0;padding:0;overflow:visible}.v-spw.st .v-spn::before{top:9px;left:0;right:0;width:auto}.v-spw.st .v-spn span{font-size:.9rem}.v-spw.st .v-spn span:nth-child(3),.v-spw.st .v-spn span:nth-child(5),.v-spw.st .v-spn span:nth-child(6){display:none}.v-spw.st{padding-bottom:44px}}
