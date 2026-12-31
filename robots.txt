@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /gracias.html
-Disallow: /articulo-plantilla.html
 
-Sitemap: https://aeradvisors.xyz/sitemap.xml
