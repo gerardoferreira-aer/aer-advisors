@@ -107,7 +107,7 @@ function ribbon(X,W,H,t,o){var G=o.G,st=o.st,k=o.k,P=[new Path2D(),new Path2D(),
   X.fillStyle=hot?'#e4fbea':'rgba(143,211,166,'+Math.min(1,.1+.78*c[2]*c[2]+.1*fl+gl).toFixed(3)+')';X.fillRect(c[0]*G+(G-s)/2,c[1]*G+(G-s)/2,s,s);
   if(hot&&on[(c[0]+1)+','+c[1]]){X.fillStyle='rgba(228,251,234,.5)';X.fillRect(c[0]*G+G/2,c[1]*G+G/2-.6,G,1.2)}}}
 $$('canvas[data-field]').forEach(function(cv){var X=cv.getContext('2d'),W=0,H=0,vis=true,hx=.5,tx=.5,last=0,O={};
- function size(){var r=cv.getBoundingClientRect(),d=Math.min(2,window.devicePixelRatio||1);W=r.width;H=r.height;var s=W<700;O=s?{G:6,st:3,k:190,d:.8,a:.36,b:.66,lw:1}:{G:10,st:4,k:Math.max(300,W*.29),d:1,a:.38,b:.66,lw:1.2};cv.width=W*d;cv.height=H*d;X.setTransform(d,0,0,d,0,0)}
+ function size(){var r=cv.getBoundingClientRect(),d=Math.min(2,window.devicePixelRatio||1);W=r.width;H=r.height;var s=W<700;O=s?{G:6,st:3,k:190,d:.8,a:.36,b:.66,lw:1}:{G:10,st:4,k:Math.max(300,W*.29),d:1,a:.38,b:.66,lw:1.2};if(cv.hasAttribute('data-lines')){O.a=2;O.b=3}if(cv.hasAttribute('data-blocks')){O.a=-2;O.b=-1}cv.width=W*d;cv.height=H*d;X.setTransform(d,0,0,d,0,0)}
  function draw(now){if(RED)now=4000;hx+=(tx-hx)*.06;O.hx=hx;X.clearRect(0,0,W,H);ribbon(X,W,H,now/1000+2,O)}
  function loop(now){if(!vis)return;if(now-last>32){last=now;draw(now)}requestAnimationFrame(loop)}
  cv.focusAt=function(u){tx=u;if(RED){hx=u;draw(0)}};
@@ -313,7 +313,7 @@ $$('[data-srf]').forEach(function(w){var cv=$('canvas',w),c=cv.getContext('2d'),
  set('fx');size();addEventListener('resize',size);onLang(function(){say();kick()});
  if('IntersectionObserver' in window)new IntersectionObserver(function(e){var v=e[0].isIntersecting;if(v&&!vis){vis=true;if(!t0){t0=tw=performance.now();Z0=null}kick()}else vis=v},{rootMargin:'60px'}).observe(cv);else{vis=true;kick()}});
 /* cápsula de mercados: un dato a la vez; al tocarla se abre con los tres apartados */
-if(!/^(contacto|privacidad|404|articulo-plantilla)/.test(here))(function(){
+if(!D.documentElement.hasAttribute('data-corp')&&!/^(contacto|privacidad|404|articulo-plantilla)/.test(here))(function(){
  var days=(Date.now()-Date.parse(TK.f+'T21:00:00Z'))/864e5,old=days>14,live=false,tv=0,cur=-1,open=false,hold=0,tab=1,web=location.protocol!=='file:'||window.AERTICK;
  var L=function(es,en,tg,x){tg=tg||'span';return'<'+tg+(x?' '+x:'')+' data-es="'+es+'" data-en="'+en+'">'+(EN()?en:es)+'</'+tg+'>'},
   usd=function(v){return'US$'+(v>=1e4?Math.round(v).toLocaleString('en-US'):v>=1?v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}):v.toFixed(4))},
